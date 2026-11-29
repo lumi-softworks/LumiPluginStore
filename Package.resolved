@@ -1,0 +1,105 @@
+{
+  "originHash" : "29c142b757bd8d08f3e8ac16364e3cf520291c26f427ba0ac44a5780dd5ed538",
+  "pins" : [
+    {
+      "identity" : "lumikernel",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKernel.git",
+      "state" : {
+        "revision" : "de4680d6dc63e335902e01eb04e259073c3a4d7d",
+        "version" : "1.1.3"
+      }
+    },
+    {
+      "identity" : "lumikitagenttool",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitAgentTool.git",
+      "state" : {
+        "revision" : "fdeddb86a029269bd7943da3ce13c49b4cea65ee",
+        "version" : "1.0.6"
+      }
+    },
+    {
+      "identity" : "lumikitkeychain",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitKeychain.git",
+      "state" : {
+        "revision" : "a30b264c1561c7fd755939b2148f7058c1f2b3d6",
+        "version" : "1.0.2"
+      }
+    },
+    {
+      "identity" : "lumikitllm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitLLM.git",
+      "state" : {
+        "revision" : "40abf61e2af7207c796f53a027ead8a0b4761ff8",
+        "version" : "1.3.0"
+      }
+    },
+    {
+      "identity" : "lumikittestsupport",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitTestSupport.git",
+      "state" : {
+        "revision" : "16c05ee1f21c50814abc14922963394accd39648",
+        "version" : "1.0.2"
+      }
+    },
+    {
+      "identity" : "lumilocalization",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiLocalization.git",
+      "state" : {
+        "revision" : "51d858eddd98e25b240685039960d8796c2aaaac",
+        "version" : "1.0.4"
+      }
+    },
+    {
+      "identity" : "lumilogging",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiLogging.git",
+      "state" : {
+        "revision" : "8857897d6a12f9f18c3ba0e2a865512838e122ab",
+        "version" : "1.0.4"
+      }
+    },
+    {
+      "identity" : "lumiproviders",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviders.git",
+      "state" : {
+        "revision" : "b230300f8d1098454fcad74851110370a684203b",
+        "version" : "1.28.3"
+      }
+    },
+    {
+      "identity" : "lumisettings",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiSettings.git",
+      "state" : {
+        "revision" : "f57e4b8a801d5ebbac939a191d1e0e4d27c39dd5",
+        "version" : "1.1.3"
+      }
+    },
+    {
+      "identity" : "lumistorekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiStoreKit.git",
+      "state" : {
+        "revision" : "885681b0da09d8708f13e9cd27131bf0b970ae42",
+        "version" : "1.0.4"
+      }
+    },
+    {
+      "identity" : "lumiui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiUI.git",
+      "state" : {
+        "revision" : "6e187bcc2d36c5f98f2c498e79e49562ed351191",
+        "version" : "1.19.3"
+      }
+    }
+  ],
+  "version" : 3
+}
