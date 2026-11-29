@@ -144,39 +144,39 @@ public final class StoreViewModel: ObservableObject {
     // MARK: - Published State
 
     /// 订阅组（每个组内是互为替代品的商品档位）。
-    @Published private(set) var productGroups: [StoreProductGroup] = []
+    @Published public private(set) var productGroups: [StoreProductGroup] = []
 
     /// 已购买的商品 ID 集合。
     ///
     /// 用于在商品卡片上标记「已购买」，避免用户重复购买同一档位。
-    @Published private(set) var purchasedProductIDs: Set<String> = []
+    @Published public private(set) var purchasedProductIDs: Set<String> = []
 
     /// 是否正在加载商品。
-    @Published private(set) var isLoading = false
+    @Published public private(set) var isLoading = false
 
     /// 正在购买的商品 ID。
-    @Published private(set) var purchasingProductID: String?
+    @Published public private(set) var purchasingProductID: String?
 
     /// 恢复购买状态。
-    @Published private(set) var restoreState: StoreRestoreState = .idle
+    @Published public private(set) var restoreState: StoreRestoreState = .idle
 
     /// 当前权益快照。
-    @Published private(set) var entitlement: StoreEntitlementSnapshot = .none
+    @Published public private(set) var entitlement: StoreEntitlementSnapshot = .none
 
     /// 加载错误。
     ///
     /// 非 `nil` 时以横幅形式提示，但**不清空已有商品**。
-    @Published private(set) var loadError: Error?
+    @Published public private(set) var loadError: Error?
 
     /// 购买错误。
     ///
     /// 与 `loadError` **分开**：购买失败不是「商品列表刷新失败」。若混用，
     /// UI 只会显示硬编码的「Refresh failed」横幅，而正文是购买错误
     ///（如 "App Store verification failed"）——用户会误以为商品下架。
-    @Published private(set) var purchaseError: Error?
+    @Published public private(set) var purchaseError: Error?
 
     /// 恢复购买错误。
-    @Published private(set) var restoreError: Error?
+    @Published public private(set) var restoreError: Error?
 
     // MARK: - Dependencies
 
